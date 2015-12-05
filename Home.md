@@ -1,0 +1,6 @@
+Bienvenido al wiki buenavista !
+
+En este espacio pretendo presentar la organización de la aplicación, código, base de datos y sus estructuras.
+
+Framework CakePHP.  
+Base de datos MySQL.  
