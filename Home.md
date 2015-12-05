@@ -1,4 +1,4 @@
-Bienvenido al wiki buenavista !
+# ## ### Bienvenido al wiki buenavista !
 
 En este espacio pretendo presentar la organización de la aplicación, código, base de datos y sus estructuras.
 
