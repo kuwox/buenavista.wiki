@@ -2,6 +2,6 @@
 
 En este espacio pretendo presentar la organización de la aplicación, código, base de datos y sus estructuras.
 
-Framework CakePHP.  
-Base de datos MySQL.  
-Estructura de la base de datos.  
+* Framework CakePHP.  
+* Base de datos MySQL.  
+* Estructura de la base de datos.  
