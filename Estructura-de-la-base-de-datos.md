@@ -14,6 +14,8 @@ Esta tabla contendrá él o los usuarios que pueden acceder al sistema.
 **modified:** Se utiliza para establecer la fecha de modificación del usuario.  
 
 **Tabla customers:**  
+Esta tabla contendrá los Clientes registrados.  
+
 **id:** campo para control interno del Framework.  
 **name:** Nombre del cliente.  
 **lastname:** Apellido del cliente.  
@@ -29,6 +31,8 @@ Esta tabla contendrá él o los usuarios que pueden acceder al sistema.
 **modified:** Se utiliza para establecer la fecha de modificación del usuario.  
 
 **Tabla invoices:**  
+Esta tabla contendrá los pagos que los clientes realizarán.  
+
 **id:** campo para control interno del Framework.  
 **customers_id:** Usado para vincular el Cliente a la tabla invoices.  
 **invoice_no:** Establece el número de factura.  
