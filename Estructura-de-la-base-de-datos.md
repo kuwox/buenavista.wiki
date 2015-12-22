@@ -38,5 +38,7 @@ Esta tabla contendrá los pagos que los clientes realizarán.
 **customers_id:** Usado para vincular el Cliente a la tabla invoices.  
 **invoice_no:** Establece el número de factura.  
 **invoice_date:** Usado para colocar la fecha de facturación.  
-**amount decimal:** Monto a pagar.  
+**amount:** Monto a pagar.  
+**pay_method:** Método de pago, el cual puede ser Efectivo, Depósito o Transferencia Bancaria.  
+**pay_reference:** Referencia del Depósito o Transferencia.  
 **status_id:** Status de la factura, donde usaremos los términos "Pagado" o "Pendiente".  
