@@ -20,6 +20,7 @@ Esta tabla contendrá los Clientes registrados.
 **name:** Nombre del cliente.  
 **lastname:** Apellido del cliente.  
 **identification:** Número de identificación personal del Cliente.  
+**email:** Correo electrónico del Cliente.  
 **package:** Tipo de plan de Internet al que está suscrito el cliente.  
 **price:** Precio del plan de Internet.  
 **device:** Dispositivo que usa el cliente para conectarse a Internet.  
